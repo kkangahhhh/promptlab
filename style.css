@@ -107,6 +107,8 @@
 #kpl-toasts .kpl-toast.out { opacity: 0; }
 
 /* 여는 버튼: 실리 입력창 안, 보내기 버튼 왼쪽 (색은 index.js의 tintFab이 보내기 버튼에 맞춰요) */
+#send_form #rightSendForm.kpl-row1 { display: flex !important; flex-flow: row nowrap !important; align-items: center; width: auto !important; min-width: max-content !important; flex: none !important; }
+#send_form #rightSendForm.kpl-row1 > #send_but { flex: none !important; }
 #rightSendForm > #kpl-fab { order: 1; flex: none; width: 30px; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
 #rightSendForm > #kpl-fab > i { font-size: 17px; line-height: 1; pointer-events: none; }
 

@@ -4771,6 +4771,7 @@ ${cut(B.content, 2500)}`;
     let fab = document.getElementById("kpl-fab");
     if (getSettings().fabHidden) {
       fab?.remove();
+      document.querySelector(".kpl-row1")?.classList.remove("kpl-row1");
       return;
     }
     if (fab && fab === fabEl) return;
@@ -4788,6 +4789,8 @@ ${cut(B.content, 2500)}`;
     fab.innerHTML = '<i class="fa-solid fa-vial" aria-hidden="true"></i>';
     fab.addEventListener("click", openPopup);
     send.before(fab);
+    /* 폰에서 버튼을 세로로 쌓는 테마에서도 보내기가 밑으로 밀려 잘리지 않게, 이 칸은 늘 한 줄로 */
+    send.parentElement?.classList.add("kpl-row1");
     tintFab();
     setFabBusy(!!state.rerolling);
   }
