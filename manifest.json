@@ -1,0 +1,11 @@
+{
+    "display_name": "프롬프트 랩",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "",
+    "version": "1.15.23-st.11",
+    "homePage": ""
+}
